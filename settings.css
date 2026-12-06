@@ -1,0 +1,480 @@
+
+.settings-page {
+    max-width: 1050px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.settings-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.settings-header h1 {
+    font-size: 25px;
+}
+
+.settings-header p {
+    color: #8490a2;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.setting-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    border: 1px solid #e8ebf1;
+    margin-bottom: 20px;
+}
+
+.setting-card h2 {
+    font-size: 17px;
+    margin-bottom: 22px;
+}
+
+.setting-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.setting-card input,
+.setting-card select {
+    font-family: inherit;
+}
+
+.setting-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.setting-row strong {
+    font-size: 14px;
+}
+
+.setting-row p,
+.setting-description {
+    font-size: 12px;
+    color: #8792a3;
+    margin-top: 7px;
+    line-height: 2;
+}
+
+.save-setting,
+.import-btn {
+    display: inline-block;
+    background: #c99d50;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 13px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.import-btn input {
+    display: none;
+}
+
+.backup-buttons {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.danger-card {
+    border-color: #f3dada;
+}
+
+.danger-btn {
+    background: #c83d3d;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-family: inherit;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.about-card p {
+    color: #788599;
+    font-size: 13px;
+    margin: 10px 0;
+}
+
+.settings-footer {
+    text-align: center;
+    font-size: 11px;
+    color: #9aa4b2;
+    padding: 20px;
+}
+
+/* کلید تغییر حالت */
+
+.switch {
+    position: relative;
+    width: 52px;
+    height: 28px;
+}
+
+.switch input {
+    display: none;
+}
+
+.switch-slider {
+    position: absolute;
+    inset: 0;
+    background: #cbd1da;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.switch-slider::before {
+    content: "";
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background: white;
+    border-radius: 50%;
+    top: 4px;
+    right: 4px;
+    transition: 0.3s;
+}
+
+.switch input:checked + .switch-slider {
+    background: #c99d50;
+}
+
+.switch input:checked + .switch-slider::before {
+    transform: translateX(-24px);
+}
+
+@media(max-width: 650px) {
+    .settings-page {
+        padding: 15px 10px;
+    }
+
+    .settings-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .setting-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .setting-card {
+        padding: 18px;
+    }
+
+    .backup-buttons {
+        flex-direction: column;
+    }
+
+    .backup-buttons button,
+    .backup-buttons label {
+        text-align: center;
+    }
+}
+
+/* حالت تاریک صفحه تنظیمات */
+
+body.dark-theme {
+    background: #101827;
+    color: #edf2f8;
+}
+
+body.dark-theme .setting-card {
+    background: #1b2940;
+    border-color: #35445c;
+}
+
+body.dark-theme .setting-card h2,
+body.dark-theme .setting-row strong {
+    color: #edf2f8;
+}
+
+body.dark-theme .setting-card input,
+body.dark-theme .setting-card select {
+    background: #253650;
+    color: white;
+    border-color: #45536b;
+}
+
+body.dark-theme .settings-header p,
+body.dark-theme .setting-description,
+body.dark-theme .setting-row p {
+    color: #b6c1d0;
+}
+
+/* ظاهر جدید تنظیمات */
+
+.settings-header {
+    background: linear-gradient(120deg, #172943, #294765);
+    color: white;
+    padding: 27px;
+    border-radius: 16px;
+}
+
+.settings-header p {
+    color: #d1dbea;
+}
+
+.setting-card {
+    padding: 28px;
+    margin-bottom: 22px;
+}
+
+.setting-card h2 {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 16px;
+}
+
+.theme-preview {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    background: #f3f5f9;
+    border: 1px solid #e5e9f0;
+    padding: 18px;
+    border-radius: 12px;
+    margin: 20px 0;
+}
+
+.theme-preview span {
+    font-size: 13px;
+    color: #42536a;
+}
+
+#saveAppearance {
+    min-width: 180px;
+}
+
+body.dark-theme .theme-preview {
+    background: #253650;
+    border-color: #45536b;
+}
+
+body.dark-theme .theme-preview span {
+    color: white;
+}
+
+@media(max-width: 650px) {
+    .settings-header {
+        padding: 20px;
+    }
+
+    .setting-card {
+        padding: 18px;
+    }
+
+    .theme-preview {
+        align-items: stretch;
+        flex-direction: column;
+    }
+}
+
+.settings-page {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px 20px;
+}
+
+.settings-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.settings-header h1 {
+    font-size: 25px;
+    color: var(--text);
+}
+
+.settings-header p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.settings-card {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow);
+}
+
+.settings-card h2 {
+    font-size: 17px;
+    margin-bottom: 22px;
+}
+
+.settings-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.settings-card .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 15px;
+}
+
+.settings-card label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.settings-card input,
+.settings-card textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--border);
+    background: var(--input-bg);
+    color: var(--text);
+    border-radius: 9px;
+    font-family: inherit;
+    outline: none;
+}
+
+.settings-card input:focus,
+.settings-card textarea:focus {
+    border-color: var(--gold);
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+.setting-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 17px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.setting-row strong {
+    font-size: 14px;
+}
+
+.setting-row p,
+.settings-description {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 7px;
+}
+
+.setting-row button,
+.settings-card > button,
+.upload-button {
+    padding: 11px 16px;
+    border: none;
+    border-radius: 9px;
+    background: var(--gold);
+    color: white;
+    font-family: inherit;
+    cursor: pointer;
+    font-size: 12px;
+    text-align: center;
+}
+
+.upload-button {
+    display: inline-block;
+}
+
+#themeStatus,
+#backupStatus {
+    font-size: 12px;
+    margin-top: 15px;
+    color: var(--muted);
+}
+
+.storage-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.storage-grid div {
+    padding: 20px;
+    background: var(--background);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.storage-grid span,
+.storage-grid strong {
+    display: block;
+}
+
+.storage-grid span {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.storage-grid strong {
+    font-size: 23px;
+    color: var(--gold);
+    margin-top: 12px;
+}
+
+.danger-card {
+    border-color: #e8b3b3;
+}
+
+.danger-card > button {
+    background: #c83d3d;
+}
+
+@media(max-width: 650px) {
+    .settings-page {
+        padding: 15px 10px;
+    }
+
+    .settings-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .settings-grid,
+    .storage-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .settings-card {
+        padding: 17px;
+    }
+
+    .setting-row {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .setting-row button,
+    .upload-button {
+        width: 100%;
+    }
+}

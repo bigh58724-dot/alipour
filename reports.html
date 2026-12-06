@@ -1,0 +1,177 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>گزارش‌ها | املاک عالی‌پور</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="reports.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<main class="reports-page">
+
+    <header class="reports-header">
+        <div>
+            <h1>مرکز گزارش‌های املاک عالی‌پور</h1>
+            <p>گزارش مدیریتی املاک، مشتریان، قراردادها و درآمد دفتر</p>
+        </div>
+
+        <div class="report-header-actions">
+            <a href="index.html" class="back-btn">بازگشت به داشبورد</a>
+            <button type="button" id="printReport">چاپ گزارش</button>
+            <button type="button" id="copyReport">کپی گزارش</button>
+        </div>
+    </header>
+
+    <!-- فیلتر گزارش -->
+
+    <section class="report-panel">
+        <div class="report-filter">
+            <label for="reportPeriod">بازه گزارش:</label>
+
+            <select id="reportPeriod">
+                <option value="all">تمام اطلاعات</option>
+                <option value="7">۷ روز اخیر</option>
+                <option value="30" selected>۳۰ روز اخیر</option>
+                <option value="90">۹۰ روز اخیر</option>
+                <option value="365">یک سال اخیر</option>
+            </select>
+
+            <button type="button" id="refreshReport">
+                به‌روزرسانی گزارش
+            </button>
+        </div>
+
+        <p id="reportUpdated">گزارش هنوز به‌روزرسانی نشده است.</p>
+    </section>
+
+    <!-- آمار کلی -->
+
+    <section class="report-stats">
+
+        <article class="report-stat">
+            <span>کل املاک</span>
+            <strong id="propertyCount">۰</strong>
+            <small>فایل‌های ملکی ثبت‌شده</small>
+        </article>
+
+        <article class="report-stat">
+            <span>کل مشتریان</span>
+            <strong id="customerCount">۰</strong>
+            <small>مشتریان ثبت‌شده</small>
+        </article>
+
+        <article class="report-stat">
+            <span>کل قراردادها</span>
+            <strong id="contractCount">۰</strong>
+            <small>قراردادهای ثبت‌شده</small>
+        </article>
+
+        <article class="report-stat">
+            <span>قراردادهای فعال</span>
+            <strong id="activeCount">۰</strong>
+            <small>قراردادهای فعال</small>
+        </article>
+
+    </section>
+
+    <!-- گزارش مالی -->
+
+    <section class="report-section">
+
+        <h2>گزارش مالی دفتر</h2>
+
+        <div class="financial-grid">
+
+            <article class="financial-card">
+                <span>مجموع کمیسیون</span>
+                <strong id="totalCommission">۰</strong>
+                <small>تومان</small>
+            </article>
+
+            <article class="financial-card">
+                <span>سهم مشاوران</span>
+                <strong id="consultantIncome">۰</strong>
+                <small>تومان</small>
+            </article>
+
+            <article class="financial-card">
+                <span>سهم دفتر</span>
+                <strong id="officeIncome">۰</strong>
+                <small>تومان</small>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- نمودار معاملات -->
+
+    <section class="report-section">
+
+        <h2>گزارش انواع قراردادها</h2>
+
+        <div id="dealChart" class="deal-chart"></div>
+
+    </section>
+
+    <!-- جدول گزارش قراردادها -->
+
+    <section class="report-section">
+
+        <div class="report-table-header">
+            <div>
+                <h2>فهرست قراردادها</h2>
+                <p>جست‌وجو در قراردادهای ثبت‌شده</p>
+            </div>
+
+            <input
+                type="search"
+                id="reportSearch"
+                placeholder="نام ملک، مشاور یا طرف قرارداد..."
+            >
+        </div>
+
+        <div class="report-table-wrapper">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>شماره قرارداد</th>
+                        <th>نوع معامله</th>
+                        <th>طرف اول</th>
+                        <th>طرف دوم</th>
+                        <th>نام ملک</th>
+                        <th>وضعیت</th>
+                    </tr>
+                </thead>
+
+                <tbody id="reportContractList"></tbody>
+            </table>
+
+        </div>
+
+        <p id="emptyReport">قراردادی برای نمایش وجود ندارد.</p>
+
+    </section>
+
+    <footer class="reports-footer">
+        <p>سامانه مدیریت املاک عالی‌پور</p>
+        <p>گزارش‌های این صفحه بر اساس اطلاعات ذخیره‌شده در همین مرورگر هستند.</p>
+    </footer>
+
+</main>
+
+<script src="theme.js"></script>
+<script src="reports.js"></script>
+
+</body>
+</html>

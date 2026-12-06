@@ -1,0 +1,153 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>مدیریت مشتریان | املاک عالی‌پور</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="customers.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<main class="customers-page">
+
+    <header class="customers-header">
+        <div>
+            <h1>مدیریت مشتریان</h1>
+            <p>سیستم ثبت و مدیریت مشتریان املاک عالی‌پور</p>
+        </div>
+
+        <a href="index.html" class="back-btn">بازگشت به داشبورد</a>
+    </header>
+
+    <!-- فرم ثبت مشتری -->
+
+    <section class="customer-card">
+
+        <h2 id="formTitle">＋ ثبت مشتری جدید</h2>
+
+        <form id="customerForm">
+
+            <div class="customer-grid">
+
+                <div class="form-group">
+                    <label>نام و نام خانوادگی</label>
+                    <input type="text" id="customerName" required placeholder="نام مشتری">
+                </div>
+
+                <div class="form-group">
+                    <label>شماره تماس</label>
+                    <input type="tel" id="customerPhone" required placeholder="09xxxxxxxxx">
+                </div>
+
+                <div class="form-group">
+                    <label>نوع درخواست</label>
+                    <select id="customerRequest" required>
+                        <option value="">انتخاب کنید</option>
+                        <option>خرید</option>
+                        <option>فروش</option>
+                        <option>رهن</option>
+                        <option>اجاره</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>بودجه (تومان)</label>
+                    <input type="number" id="customerBudget" min="0" placeholder="مثلاً ۲۰۰۰۰۰۰۰۰۰">
+                </div>
+
+                <div class="form-group">
+                    <label>منطقه موردنظر</label>
+                    <input type="text" id="customerArea" placeholder="مثلاً شهرک آغاجری">
+                </div>
+
+                <div class="form-group">
+                    <label>نوع ملک موردنظر</label>
+                    <select id="customerCategory">
+                        <option value="">انتخاب کنید</option>
+                        <option>آپارتمان</option>
+                        <option>ویلایی</option>
+                        <option>زمین</option>
+                        <option>مغازه</option>
+                        <option>دفتر کار</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label>توضیحات و نیاز مشتری</label>
+                <textarea id="customerDescription" rows="3"
+                    placeholder="توضیحات مشتری..."></textarea>
+            </div>
+
+            <div class="customer-actions">
+                <button type="submit" class="save-setting" id="submitButton">
+                    ذخیره مشتری
+                </button>
+
+                <button type="button" class="reset-btn" id="cancelEdit" hidden>
+                    لغو ویرایش
+                </button>
+            </div>
+
+        </form>
+
+    </section>
+
+    <!-- فهرست مشتریان -->
+
+    <section class="customer-card">
+
+        <div class="customer-list-header">
+            <div>
+                <h2>فهرست مشتریان</h2>
+                <p id="customerCount">تعداد مشتریان: ۰</p>
+            </div>
+
+            <input
+                type="search"
+                id="customerSearch"
+                placeholder="جست‌وجوی نام، تلفن یا منطقه..."
+            >
+        </div>
+
+        <div class="customer-table-wrapper">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>نام</th>
+                        <th>شماره تماس</th>
+                        <th>درخواست</th>
+                        <th>بودجه</th>
+                        <th>منطقه</th>
+                        <th>عملیات</th>
+                    </tr>
+                </thead>
+
+                <tbody id="customerList"></tbody>
+            </table>
+
+        </div>
+
+        <p id="emptyCustomers">
+            هنوز مشتری ثبت نشده است.
+        </p>
+
+    </section>
+
+</main>
+
+<script src="theme.js"></script>
+<script src="customers.js"></script>
+
+</body>
+</html>

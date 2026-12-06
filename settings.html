@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>تنظیمات | املاک عالی‌پور</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="settings.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<main class="settings-page">
+
+    <header class="settings-header">
+        <div>
+            <h1>تنظیمات سیستم</h1>
+            <p>مدیریت و شخصی‌سازی نرم‌افزار املاک عالی‌پور</p>
+        </div>
+
+        <a href="index.html" class="back-btn">بازگشت به داشبورد</a>
+    </header>
+
+    <!-- اطلاعات دفتر -->
+    <section class="setting-card">
+        <h2>🏢 اطلاعات دفتر املاک</h2>
+
+        <div class="setting-grid">
+
+            <div class="form-group">
+                <label>نام دفتر</label>
+                <input type="text" id="officeName">
+            </div>
+
+            <div class="form-group">
+                <label>نام مدیر</label>
+                <input type="text" id="managerName">
+            </div>
+
+            <div class="form-group">
+                <label>شماره تماس دفتر</label>
+                <input type="tel" id="officePhone">
+            </div>
+
+            <div class="form-group">
+                <label>شهر دفتر</label>
+                <input type="text" id="officeCity">
+            </div>
+
+        </div>
+
+        <button class="save-setting" id="saveOffice">
+            ذخیره اطلاعات دفتر
+        </button>
+    </section>
+
+    <!-- تنظیمات نمایش -->
+    <section class="setting-card">
+        <h2>🎨 تنظیمات نمایش</h2>
+
+        <div class="setting-row">
+            <div>
+                <strong>حالت تاریک</strong>
+                <p>تغییر رنگ ظاهری نرم‌افزار</p>
+            </div>
+
+            <label class="switch">
+                <input type="checkbox" id="darkMode">
+                <span class="switch-slider"></span>
+            </label>
+        </div>
+
+        <div class="form-group">
+            <label>واحد پول</label>
+
+            <select id="currency">
+                <option value="تومان">تومان</option>
+                <option value="ریال">ریال</option>
+            </select>
+        </div>
+    </section>
+
+    <!-- پشتیبان گیری -->
+    <section class="setting-card">
+        <h2>💾 پشتیبان‌گیری اطلاعات</h2>
+
+        <p class="setting-description">
+            از اطلاعات ملکی خود نسخه پشتیبان تهیه کن تا در صورت نیاز بتوانی آن را بازیابی کنی.
+        </p>
+
+        <div class="backup-buttons">
+
+            <button class="save-setting" id="backupBtn">
+                دانلود نسخه پشتیبان
+            </button>
+
+            <label class="import-btn">
+                بازیابی نسخه پشتیبان
+                <input type="file" id="restoreFile" accept=".json">
+            </label>
+
+        </div>
+    </section>
+
+    <!-- پاک سازی -->
+    <section class="setting-card danger-card">
+        <h2>⚠️ پاک‌سازی اطلاعات</h2>
+
+        <p class="setting-description">
+            این عملیات می‌تواند اطلاعات املاک ذخیره‌شده را حذف کند.
+            قبل از انجام آن نسخه پشتیبان بگیر.
+        </p>
+
+        <button class="danger-btn" id="clearBtn">
+            حذف تمام فایل‌های ملکی
+        </button>
+    </section>
+
+    <!-- درباره -->
+    <section class="setting-card about-card">
+        <h2>درباره نرم‌افزار</h2>
+
+        <p>نام برنامه: AALIPOUR REAL ESTATE</p>
+        <p>نسخه: 1.0.0</p>
+        <p>سیستم مدیریت هوشمند املاک</p>
+    </section>
+
+    <footer class="settings-footer">
+        AALIPOUR REAL ESTATE © 2026
+    </footer>
+
+</main>
+
+<script src="settings.js"></script>
+
+</body>
+</html>
+
+<section class="setting-card">
+    <h2>🎨 شخصی‌سازی ظاهر برنامه</h2>
+
+    <div class="setting-row">
+        <div>
+            <strong>حالت روز و شب</strong>
+            <p>تغییر ظاهر تمام صفحات نرم‌افزار</p>
+        </div>
+
+        <label class="switch">
+            <input type="checkbox" id="darkMode">
+            <span class="switch-slider"></span>
+        </label>
+    </div>
+
+    <div class="form-group">
+        <label>رنگ اصلی برنامه</label>
+        <select id="accentColor">
+            <option value="gold">طلایی لوکس</option>
+            <option value="blue">آبی حرفه‌ای</option>
+            <option value="green">سبز کلاسیک</option>
+            <option value="purple">بنفش مدرن</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>واحد پول</label>
+        <select id="currency">
+            <option value="تومان">تومان</option>
+            <option value="ریال">ریال</option>
+        </select>
+    </div>
+
+    <div class="theme-preview" id="themePreview">
+        <span>پیش‌نمایش رنگ برنامه</span>
+        <button type="button" class="save-setting">دکمه نمونه</button>
+    </div>
+
+    <button class="save-setting" id="saveAppearance">
+        ذخیره ظاهر برنامه
+    </button>
+</section>
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>تنظیمات | املاک عالی‌پور</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="settings.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<main class="settings-page">
+
+    <header class="settings-header">
+        <div>
+            <h1>تنظیمات نرم‌افزار</h1>
+            <p>مدیریت و شخصی‌سازی املاک عالی‌پور</p>
+        </div>
+
+        <a href="index.html" class="back-btn">بازگشت به داشبورد</a>
+    </header>
+
+    <!-- مشخصات دفتر -->
+
+    <section class="settings-card">
+
+        <h2>🏢 مشخصات دفتر املاک</h2>
+
+        <form id="officeForm">
+
+            <div class="settings-grid">
+
+                <div class="form-group">
+                    <label>نام دفتر</label>
+                    <input id="officeName" required>
+                </div>
+
+                <div class="form-group">
+                    <label>نام مدیر</label>
+                    <input id="managerName">
+                </div>
+
+                <div class="form-group">
+                    <label>شماره تماس</label>
+                    <input id="officePhone" type="tel">
+                </div>
+
+                <div class="form-group">
+                    <label>شماره دوم</label>
+                    <input id="officePhone2" type="tel">
+                </div>
+
+                <div class="form-group full-width">
+                    <label>آدرس دفتر</label>
+                    <textarea id="officeAddress" rows="3"></textarea>
+                </div>
+
+                <div class="form-group full-width">
+                    <label>توضیحات دفتر</label>
+                    <textarea id="officeDescription" rows="3"></textarea>
+                </div>
+
+            </div>
+
+            <button type="submit" class="save-setting">
+                ذخیره مشخصات دفتر
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- تنظیمات ظاهر -->
+
+    <section class="settings-card">
+
+        <h2>🎨 تنظیمات ظاهر</h2>
+
+        <div class="setting-row">
+            <div>
+                <strong>حالت روز</strong>
+                <p>پس‌زمینه روشن و مناسب محیط اداری</p>
+            </div>
+
+            <button type="button" id="lightTheme">
+                فعال‌سازی روز
+            </button>
+        </div>
+
+        <div class="setting-row">
+            <div>
+                <strong>حالت شب</strong>
+                <p>ظاهر تیره برای محیط کم‌نور</p>
+            </div>
+
+            <button type="button" id="darkTheme">
+                فعال‌سازی شب
+            </button>
+        </div>
+
+        <p id="themeStatus"></p>
+
+    </section>
+
+    <!-- پشتیبان گیری -->
+
+    <section class="settings-card">
+
+        <h2>💾 پشتیبان‌گیری اطلاعات</h2>
+
+        <p class="settings-description">
+            از اطلاعات ذخیره‌شده نرم‌افزار یک نسخه پشتیبان تهیه کن.
+        </p>
+
+        <div class="setting-row">
+            <div>
+                <strong>دریافت نسخه پشتیبان</strong>
+                <p>ذخیره اطلاعات در قالب فایل JSON</p>
+            </div>
+
+            <button type="button" id="backupButton">
+                دریافت پشتیبان
+            </button>
+        </div>
+
+        <div class="setting-row">
+            <div>
+                <strong>بازیابی اطلاعات</strong>
+                <p>بازگردانی اطلاعات از فایل پشتیبان</p>
+            </div>
+
+            <label class="upload-button">
+                انتخاب فایل پشتیبان
+                <input type="file" id="restoreFile" accept=".json,application/json" hidden>
+            </label>
+        </div>
+
+        <p id="backupStatus"></p>
+
+    </section>
+
+    <!-- وضعیت ذخیره سازی -->
+
+    <section class="settings-card">
+
+        <h2>📊 وضعیت اطلاعات</h2>
+
+        <div class="storage-grid">
+
+            <div>
+                <span>مشتریان</span>
+                <strong id="storedCustomers">۰</strong>
+            </div>
+
+            <div>
+                <span>قراردادها</span>
+                <strong id="storedContracts">۰</strong>
+            </div>
+
+            <div>
+                <span>محاسبات کمیسیون</span>
+                <strong id="storedCommissions">۰</strong>
+            </div>
+
+        </div>
+
+        <button type="button" id="refreshStorage">
+            به‌روزرسانی وضعیت
+        </button>
+
+    </section>
+
+    <!-- پاک سازی -->
+
+    <section class="settings-card danger-card">
+
+        <h2>⚠️ مدیریت اطلاعات آزمایشی</h2>
+
+        <p>
+            این گزینه فقط برای پاک‌کردن اطلاعات آزمایشی است.
+            قبل از انجام آن نسخه پشتیبان تهیه کن.
+        </p>
+
+        <button type="button" id="clearDemoData">
+            پاک کردن اطلاعات آزمایشی
+        </button>
+
+    </section>
+
+</main>
+
+<script src="theme.js"></script>
+<script src="settings.js"></script>
+
+</body>
+</html>

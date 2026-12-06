@@ -1,0 +1,229 @@
+
+.contracts-page {
+    max-width: 1200px;
+    margin: auto;
+    padding: 25px 20px;
+}
+
+.contracts-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.contracts-header h1 {
+    font-size: 25px;
+    color: var(--text);
+}
+
+.contracts-header p {
+    color: var(--muted);
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+.contract-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin-bottom: 22px;
+}
+
+.contract-stat {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: var(--shadow);
+}
+
+.contract-stat span {
+    display: block;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.contract-stat strong {
+    display: block;
+    font-size: 26px;
+    color: var(--gold);
+    margin-top: 12px;
+}
+
+.contract-card {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow);
+}
+
+.contract-card h2 {
+    font-size: 17px;
+    margin-bottom: 22px;
+}
+
+.contract-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 17px;
+}
+
+.contract-card .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 16px;
+}
+
+.contract-card label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.contract-card input,
+.contract-card select,
+.contract-card textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: var(--input-bg);
+    color: var(--text);
+    font-family: inherit;
+    outline: none;
+}
+
+.contract-card input:focus,
+.contract-card select:focus,
+.contract-card textarea:focus {
+    border-color: var(--gold);
+}
+
+.contract-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.contract-list-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.contract-list-header p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.contract-list-header input {
+    max-width: 300px;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    font-family: inherit;
+}
+
+.contract-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.contract-table-wrapper table {
+    width: 100%;
+    min-width: 950px;
+    border-collapse: collapse;
+}
+
+.contract-table-wrapper th,
+.contract-table-wrapper td {
+    padding: 13px 10px;
+    text-align: right;
+    border-bottom: 1px solid var(--border);
+    font-size: 12px;
+}
+
+.contract-table-wrapper th {
+    background: #f0f3f8;
+}
+
+.contract-table-wrapper tr:hover {
+    background: #faf8f3;
+}
+
+.contract-table-wrapper button {
+    border: none;
+    padding: 8px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-family: inherit;
+    margin: 2px;
+}
+
+.contract-edit {
+    background: #e4efff;
+    color: #2764ae;
+}
+
+.contract-copy {
+    background: #e4f7ed;
+    color: #208b5c;
+}
+
+.contract-delete {
+    background: #ffe8e8;
+    color: #c03939;
+}
+
+#emptyContracts {
+    text-align: center;
+    color: var(--muted);
+    padding: 25px;
+}
+
+body.dark-theme .contract-table-wrapper th {
+    background: #253650;
+}
+
+body.dark-theme .contract-table-wrapper tr:hover {
+    background: #263650;
+}
+
+body.dark-theme .contract-table-wrapper td {
+    color: var(--text);
+}
+
+@media(max-width: 650px) {
+    .contracts-page {
+        padding: 15px 10px;
+    }
+
+    .contracts-header,
+    .contract-list-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .contract-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .contract-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contract-card {
+        padding: 17px;
+    }
+
+    .contract-list-header input {
+        max-width: 100%;
+    }
+}

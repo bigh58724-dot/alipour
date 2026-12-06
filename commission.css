@@ -1,0 +1,221 @@
+
+.commission-page {
+    max-width: 1150px;
+    margin: auto;
+    padding: 25px 20px;
+}
+
+.commission-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.commission-header h1 {
+    color: var(--text);
+    font-size: 25px;
+}
+
+.commission-header p {
+    color: var(--muted);
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+.commission-card {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 22px;
+    box-shadow: var(--shadow);
+}
+
+.commission-card h2 {
+    font-size: 18px;
+    margin-bottom: 22px;
+}
+
+.commission-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.commission-card .form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.commission-card label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.commission-card input,
+.commission-card select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: var(--input-bg);
+    color: var(--text);
+    font-family: inherit;
+}
+
+.commission-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 22px;
+}
+
+.result-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.result-item {
+    padding: 19px;
+    border: 1px solid var(--border);
+    background: var(--background);
+    border-radius: 12px;
+}
+
+.result-item span {
+    display: block;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.result-item strong {
+    display: block;
+    color: var(--gold);
+    font-size: 19px;
+    margin-top: 12px;
+    overflow-wrap: anywhere;
+}
+
+.highlight-result {
+    border-color: var(--gold);
+    background: #fffaf0;
+}
+
+.highlight-result strong {
+    color: #a97924;
+}
+
+.history-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.history-header p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.history-header input {
+    max-width: 300px;
+    padding: 12px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    font-family: inherit;
+}
+
+.history-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.history-table-wrapper table {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+}
+
+.history-table-wrapper th,
+.history-table-wrapper td {
+    padding: 13px;
+    text-align: right;
+    border-bottom: 1px solid var(--border);
+    font-size: 12px;
+}
+
+.history-table-wrapper th {
+    background: #f0f3f8;
+}
+
+.history-table-wrapper button {
+    border: none;
+    padding: 8px 10px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-family: inherit;
+    margin: 2px;
+}
+
+.history-copy {
+    background: #e4f7ed;
+    color: #208b5c;
+}
+
+.history-delete {
+    background: #ffe8e8;
+    color: #c03939;
+}
+
+#emptyHistory {
+    padding: 25px;
+    text-align: center;
+    color: var(--muted);
+}
+
+body.dark-theme .highlight-result {
+    background: #3a3020;
+}
+
+body.dark-theme .history-table-wrapper th {
+    background: #253650;
+}
+
+body.dark-theme .history-table-wrapper td {
+    color: var(--text);
+}
+
+@media(max-width: 650px) {
+    .commission-page {
+        padding: 15px 10px;
+    }
+
+    .commission-header,
+    .history-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .commission-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .result-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .commission-card {
+        padding: 17px;
+    }
+
+    .history-header input {
+        max-width: 100%;
+    }
+}

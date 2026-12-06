@@ -1,0 +1,247 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ثبت ملک | املاک عالی‌پور</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="property.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="property-page">
+
+    <header class="property-header">
+        <div>
+            <h1>ثبت ملک جدید</h1>
+            <p>اطلاعات ملک جدید را وارد کنید.</p>
+        </div>
+
+        <a href="index.html" class="back-btn">بازگشت به داشبورد</a>
+    </header>
+
+    <form id="propertyForm" class="property-form">
+
+        <h2>مشخصات اصلی ملک</h2>
+
+        <div class="form-grid">
+
+            <div class="form-group">
+                <label>عنوان ملک</label>
+                <input type="text" id="title" placeholder="مثلاً آپارتمان سه‌خوابه" required>
+            </div>
+
+            <div class="form-group">
+                <label>نوع ملک</label>
+                <select id="category" required>
+                    <option value="">انتخاب کنید</option>
+                    <option>آپارتمان</option>
+                    <option>ویلایی</option>
+                    <option>زمین</option>
+                    <option>مغازه</option>
+                    <option>دفتر کار</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>نوع معامله</label>
+                <select id="deal" required>
+                    <option value="">انتخاب کنید</option>
+                    <option>فروش</option>
+                    <option>رهن</option>
+                    <option>اجاره</option>
+                    <option>رهن و اجاره</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>منطقه</label>
+                <input type="text" id="area" placeholder="مثلاً شهرک آغاجری" required>
+            </div>
+
+            <div class="form-group">
+                <label>متراژ (متر)</label>
+                <input type="number" id="size" min="1" placeholder="۱۵۰" required>
+            </div>
+
+            <div class="form-group">
+                <label>تعداد خواب</label>
+                <input type="number" id="rooms" min="0" placeholder="۳">
+            </div>
+
+            <div class="form-group">
+                <label>قیمت کل (تومان)</label>
+                <input type="number" id="price" min="0" placeholder="26000000000">
+            </div>
+
+            <div class="form-group">
+                <label>ودیعه (تومان)</label>
+                <input type="number" id="deposit" min="0" placeholder="مبلغ ودیعه">
+            </div>
+
+            <div class="form-group">
+                <label>اجاره ماهانه (تومان)</label>
+                <input type="number" id="rent" min="0" placeholder="مبلغ اجاره">
+            </div>
+
+        </div>
+
+        <h2>اطلاعات مالک</h2>
+
+        <div class="form-grid">
+
+            <div class="form-group">
+                <label>نام مالک</label>
+                <input type="text" id="owner" placeholder="نام و نام خانوادگی">
+            </div>
+
+            <div class="form-group">
+                <label>شماره تماس مالک</label>
+                <input type="tel" id="phone" placeholder="09xxxxxxxxx">
+            </div>
+
+        </div>
+
+        <h2>امکانات و توضیحات</h2>
+
+        <div class="form-grid">
+
+            <div class="form-group">
+                <label>پارکینگ</label>
+                <select id="parking">
+                    <option>ندارد</option>
+                    <option>دارد</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>آسانسور</label>
+                <select id="elevator">
+                    <option>ندارد</option>
+                    <option>دارد</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>انباری</label>
+                <select id="storage">
+                    <option>ندارد</option>
+                    <option>دارد</option>
+                </select>
+            </div>
+
+        </div>
+
+        <div class="form-group full">
+            <label>آدرس کامل</label>
+            <input type="text" id="address" placeholder="آدرس ملک">
+        </div>
+
+        <div class="form-group full">
+            <label>توضیحات ملک</label>
+            <textarea id="description" rows="5" placeholder="توضیحات کامل ملک را وارد کنید..."></textarea>
+        </div>
+
+        <h2>تصاویر ملک</h2>
+
+        <div class="form-group full">
+            <label>انتخاب تصاویر</label>
+            <input type="file" id="images" accept="image/*" multiple>
+            <div id="imagePreview" class="image-preview"></div>
+        </div>
+
+        <div class="form-buttons">
+            <button type="submit" class="save-btn">ذخیره ملک</button>
+            <button type="reset" class="reset-btn">پاک کردن فرم</button>
+        </div>
+
+    </form>
+
+</div>
+
+<script src="property.js"></script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>مدیریت املاک عالی‌پور</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<main class="main">
+
+    <header class="topbar">
+        <div>
+            <h1>مدیریت املاک</h1>
+            <p>مشاهده، جست‌وجو، کپی و حذف فایل‌های ملکی</p>
+        </div>
+
+        <div class="top-actions">
+            <a href="index.html" class="back-btn">داشبورد</a>
+            <a href="property.html" class="add-btn">+ ثبت ملک جدید</a>
+        </div>
+    </header>
+
+    <section class="content-card">
+
+        <div class="section-header">
+            <div>
+                <h2>فهرست املاک</h2>
+                <p id="propertyCount">تعداد املاک: ۰</p>
+            </div>
+
+            <input
+                type="search"
+                id="propertySearch"
+                placeholder="جست‌وجوی ملک..."
+            >
+        </div>
+
+        <div class="table-wrapper">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>عنوان ملک</th>
+                        <th>منطقه</th>
+                        <th>متراژ</th>
+                        <th>معامله</th>
+                        <th>قیمت</th>
+                        <th>عملیات</th>
+                    </tr>
+                </thead>
+
+                <tbody id="propertiesList"></tbody>
+            </table>
+
+        </div>
+
+        <p id="emptyMessage" style="display:none; padding:25px; text-align:center;">
+            هنوز ملکی ثبت نشده است.
+        </p>
+
+    </section>
+
+</main>
+
+<script src="properties.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>مدیریت قراردادها | املاک عالی‌پور</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="customers.css">
+    <link rel="stylesheet" href="contracts.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<main class="contracts-page">
+
+    <header class="contracts-header">
+        <div>
+            <h1>مدیریت قراردادها</h1>
+            <p>سامانه ثبت و پیگیری قراردادهای املاک عالی‌پور</p>
+        </div>
+
+        <a href="index.html" class="back-btn">بازگشت به داشبورد</a>
+    </header>
+
+    <!-- آمار قراردادها -->
+
+    <section class="contract-stats">
+
+        <div class="contract-stat">
+            <span>کل قراردادها</span>
+            <strong id="totalContracts">۰</strong>
+        </div>
+
+        <div class="contract-stat">
+            <span>قراردادهای فعال</span>
+            <strong id="activeContracts">۰</strong>
+        </div>
+
+        <div class="contract-stat">
+            <span>قراردادهای تکمیل‌شده</span>
+            <strong id="completedContracts">۰</strong>
+        </div>
+
+    </section>
+
+    <!-- فرم قرارداد -->
+
+    <section class="contract-card">
+
+        <h2 id="contractFormTitle">＋ ثبت قرارداد جدید</h2>
+
+        <form id="contractForm">
+
+            <div class="contract-grid">
+
+                <div class="form-group">
+                    <label>نوع قرارداد</label>
+                    <select id="contractType" required>
+                        <option value="">انتخاب کنید</option>
+                        <option value="خرید">خرید</option>
+                        <option value="فروش">فروش</option>
+                        <option value="رهن">رهن</option>
+                        <option value="اجاره">اجاره</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>شماره قرارداد</label>
+                    <input type="text" id="contractNumber" readonly>
+                </div>
+
+                <div class="form-group">
+                    <label>نام طرف اول</label>
+                    <input type="text" id="partyOne" required placeholder="نام مالک یا فروشنده">
+                </div>
+
+                <div class="form-group">
+                    <label>نام طرف دوم</label>
+                    <input type="text" id="partyTwo" required placeholder="نام خریدار یا مستأجر">
+                </div>
+
+                <div class="form-group">
+                    <label>عنوان ملک</label>
+                    <input type="text" id="propertyTitle" required placeholder="مثلاً آپارتمان سه‌خوابه">
+                </div>
+
+                <div class="form-group">
+                    <label>منطقه ملک</label>
+                    <input type="text" id="propertyArea" placeholder="مثلاً شهرک آغاجری">
+                </div>
+
+                <div class="form-group">
+                    <label>مبلغ معامله (تومان)</label>
+                    <input type="number" id="dealAmount" min="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label>مبلغ رهن یا ودیعه (تومان)</label>
+                    <input type="number" id="depositAmount" min="0" value="0">
+                </div>
+
+                <div class="form-group">
+                    <label>اجاره ماهانه (تومان)</label>
+                    <input type="number" id="monthlyRent" min="0" value="0">
+                </div>
+
+                <div class="form-group">
+                    <label>تاریخ شروع</label>
+                    <input type="date" id="startDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label>تاریخ پایان</label>
+                    <input type="date" id="endDate">
+                </div>
+
+                <div class="form-group">
+                    <label>وضعیت قرارداد</label>
+                    <select id="contractStatus">
+                        <option value="فعال">فعال</option>
+                        <option value="تکمیل‌شده">تکمیل‌شده</option>
+                        <option value="لغوشده">لغوشده</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label>توضیحات</label>
+                <textarea id="contractDescription" rows="3"
+                    placeholder="توضیحات قرارداد..."></textarea>
+            </div>
+
+            <div class="contract-actions">
+
+                <button type="submit" class="save-setting" id="contractSubmit">
+                    ذخیره قرارداد
+                </button>
+
+                <button type="button" class="reset-btn" id="cancelContractEdit" hidden>
+                    لغو ویرایش
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+    <!-- لیست قراردادها -->
+
+    <section class="contract-card">
+
+        <div class="contract-list-header">
+
+            <div>
+                <h2>فهرست قراردادها</h2>
+                <p id="contractCount">تعداد قراردادها: ۰</p>
+            </div>
+
+            <input
+                type="search"
+                id="contractSearch"
+                placeholder="جست‌وجوی قرارداد..."
+            >
+
+        </div>
+
+        <div class="contract-table-wrapper">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>شماره</th>
+                        <th>نوع</th>
+                        <th>طرف اول</th>
+                        <th>طرف دوم</th>
+                        <th>ملک</th>
+                        <th>مبلغ</th>
+                        <th>وضعیت</th>
+                        <th>عملیات</th>
+                    </tr>
+                </thead>
+
+                <tbody id="contractList"></tbody>
+
+            </table>
+
+        </div>
+
+        <p id="emptyContracts">
+            هنوز قراردادی ثبت نشده است.
+        </p>
+
+    </section>
+
+</main>
+
+<script src="theme.js"></script>
+<script src="contracts.js"></script>
+
+</body>
+</html>

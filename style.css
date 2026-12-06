@@ -1,0 +1,1299 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Vazirmatn", Tahoma, sans-serif;
+    background: #f3f5f9;
+    color: #202b3c;
+}
+
+.app {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* منوی کناری */
+
+.sidebar {
+    width: 255px;
+    background: #111d32;
+    color: white;
+    padding: 25px 17px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 8px;
+    margin-bottom: 40px;
+}
+
+.brand-icon {
+    width: 45px;
+    height: 45px;
+    background: #d7ad60;
+    color: #111d32;
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.brand h2 {
+    font-size: 19px;
+}
+
+.brand span {
+    font-size: 10px;
+    color: #d7ad60;
+    letter-spacing: 2px;
+}
+
+.menu-title {
+    color: #8793a7;
+    font-size: 12px;
+    margin: 0 10px 15px;
+}
+
+.menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.menu-item {
+    text-decoration: none;
+    color: #c3ccda;
+    padding: 13px;
+    border-radius: 9px;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+.menu-item:hover,
+.menu-item.active {
+    background: #263650;
+    color: #e6bb6e;
+}
+
+.sidebar-footer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: auto;
+    padding: 18px 5px 5px;
+    border-top: 1px solid #344057;
+}
+
+.user-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #d7ad60;
+    color: #111d32;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+}
+
+.sidebar-footer strong,
+.sidebar-footer small {
+    display: block;
+}
+
+.sidebar-footer small {
+    color: #9ba8ba;
+    margin-top: 4px;
+}
+
+/* محتوای اصلی */
+
+.main {
+    flex: 1;
+    padding: 30px;
+    min-width: 0;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.topbar h1 {
+    font-size: 24px;
+}
+
+.topbar p {
+    color: #8490a2;
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+.top-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.date {
+    color: #788599;
+    font-size: 12px;
+}
+
+.add-btn {
+    background: #c99d50;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+}
+
+.add-btn:hover {
+    background: #ae843d;
+}
+
+/* بخش خوش‌آمدگویی */
+
+.welcome {
+    background: linear-gradient(110deg, #172943, #294765);
+    color: white;
+    padding: 30px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.welcome span {
+    color: #e6bb6e;
+    font-size: 12px;
+}
+
+.welcome h2 {
+    margin: 10px 0;
+    font-size: 23px;
+}
+
+.welcome p {
+    color: #c6d0dd;
+    font-size: 13px;
+}
+
+.welcome-icon {
+    font-size: 65px;
+    color: #e6bb6e;
+}
+
+/* کارت‌های آماری */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 17px;
+    margin-bottom: 25px;
+}
+
+.stat-card {
+    background: white;
+    border: 1px solid #e8ebf1;
+    padding: 20px;
+    border-radius: 13px;
+}
+
+.stat-icon {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.blue {
+    background: #e7efff;
+    color: #3974d9;
+}
+
+.green {
+    background: #e2f7ed;
+    color: #239c65;
+}
+
+.orange {
+    background: #fff0dd;
+    color: #d68a2d;
+}
+
+.purple {
+    background: #f0e9ff;
+    color: #8657d9;
+}
+
+.stat-card span {
+    font-size: 12px;
+    color: #788599;
+}
+
+.stat-card h2 {
+    font-size: 27px;
+    margin: 8px 0;
+}
+
+.stat-card small {
+    color: #a0a9b7;
+    font-size: 11px;
+}
+
+/* جدول */
+
+.content-card {
+    background: white;
+    border: 1px solid #e8ebf1;
+    padding: 23px;
+    border-radius: 14px;
+}
+
+.section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.section-header h2 {
+    font-size: 17px;
+}
+
+.section-header p {
+    color: #909bad;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.section-header input {
+    border: 1px solid #e2e6ee;
+    border-radius: 8px;
+    padding: 11px;
+    width: 220px;
+    font-family: inherit;
+    outline: none;
+}
+
+.section-header input:focus {
+    border-color: #c99d50;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    min-width: 650px;
+    border-collapse: collapse;
+    text-align: right;
+}
+
+th {
+    background: #f6f7fa;
+    color: #788599;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+td, th {
+    padding: 16px 12px;
+    border-bottom: 1px solid #edf0f4;
+    font-size: 12px;
+}
+
+td {
+    color: #47546a;
+}
+
+.status {
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+.status.sale {
+    color: #208b5c;
+    background: #e4f7ed;
+}
+
+.status.rent {
+    color: #bd7a22;
+    background: #fff2df;
+}
+
+.table-footer {
+    color: #a0a9b7;
+    font-size: 11px;
+    margin-top: 17px;
+}
+
+footer {
+    text-align: center;
+    color: #a0a9b7;
+    font-size: 11px;
+    line-height: 2;
+    margin-top: 35px;
+}
+
+/* نمایش در موبایل */
+
+@media (max-width: 1000px) {
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .main {
+        padding: 20px;
+    }
+}
+
+@media (max-width: 650px) {
+    .sidebar {
+        width: 75px;
+        padding: 15px 8px;
+    }
+
+    .brand {
+        justify-content: center;
+        padding: 0;
+    }
+
+    .brand > div:last-child,
+    .menu-title,
+    .menu-item {
+        font-size: 0;
+    }
+
+    .menu-item {
+        text-align: center;
+        padding: 14px 3px;
+    }
+
+    .sidebar-footer {
+        justify-content: center;
+    }
+
+    .sidebar-footer > div:last-child {
+        display: none;
+    }
+
+    .main {
+        padding: 12px;
+    }
+
+    .topbar {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .top-actions {
+        flex-wrap: wrap;
+    }
+
+    .stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 9px;
+    }
+
+    .stat-card {
+        padding: 12px;
+    }
+
+    .welcome {
+        padding: 20px;
+    }
+
+    .welcome h2 {
+        font-size: 17px;
+    }
+
+    .welcome-icon {
+        font-size: 40px;
+    }
+
+    .section-header {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .section-header input {
+        width: 100%;
+    }
+}
+
+.back-btn {
+    display: inline-block;
+    background: #172943;
+    color: white;
+    padding: 11px 18px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.copy-button,
+.delete-button {
+    border: none;
+    padding: 8px 13px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-family: inherit;
+    margin: 3px;
+}
+
+.copy-button {
+    background: #e4f7ed;
+    color: #208b5c;
+}
+
+.delete-button {
+    background: #ffe8e8;
+    color: #c03939;
+}
+
+.copy-button:hover {
+    background: #c8eed9;
+}
+
+.delete-button:hover {
+    background: #ffd1d1;
+}
+
+/* =================================
+   AALIPOUR DESIGN SYSTEM 2.0
+================================= */
+
+:root {
+    --gold: #c99d50;
+    --gold-hover: #ad8139;
+    --navy: #172943;
+    --background: #f5f7fb;
+    --surface: #ffffff;
+    --text: #263448;
+    --muted: #8490a2;
+    --border: #e7ebf1;
+    --input-bg: #ffffff;
+    --shadow: 0 5px 22px rgba(27, 44, 68, 0.06);
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    transition: background .25s ease, color .25s ease;
+}
+
+/* کارت‌ها */
+
+.stat-card,
+.content-card,
+.setting-card,
+.property-form {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: var(--shadow);
+    transition: .25s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 28px rgba(27, 44, 68, .10);
+}
+
+/* دکمه‌های عمومی */
+
+button,
+.add-btn,
+.save-btn,
+.save-setting,
+.import-btn,
+.back-btn,
+.reset-btn,
+.danger-btn {
+    font-family: inherit;
+    transition: all .2s ease;
+}
+
+button,
+.add-btn,
+.save-btn,
+.save-setting,
+.import-btn {
+    cursor: pointer;
+}
+
+.add-btn,
+.save-btn,
+.save-setting {
+    background: linear-gradient(135deg, #d6b16c, #b88c42);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    box-shadow: 0 4px 12px rgba(185, 140, 66, .18);
+}
+
+.add-btn:hover,
+.save-btn:hover,
+.save-setting:hover {
+    background: linear-gradient(135deg, #c49a50, #98702f);
+    transform: translateY(-2px);
+    box-shadow: 0 7px 17px rgba(185, 140, 66, .25);
+}
+
+button:active,
+.add-btn:active,
+.save-btn:active,
+.save-setting:active {
+    transform: scale(.97);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid rgba(201, 157, 80, .35);
+    outline-offset: 3px;
+}
+
+/* دکمه بازگشت */
+
+.back-btn {
+    background: #eaf0f8;
+    color: #233b5b;
+    border-radius: 10px;
+}
+
+.back-btn:hover {
+    background: #dce6f3;
+}
+
+/* فیلدهای ورودی */
+
+input,
+select,
+textarea {
+    color: var(--text);
+    background: var(--input-bg);
+    border-color: var(--border);
+    font-family: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: var(--gold) !important;
+    box-shadow: 0 0 0 3px rgba(201, 157, 80, .12);
+}
+
+/* جدول */
+
+table {
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+thead th {
+    background: #f0f3f8;
+    color: #42536a;
+}
+
+tbody tr:hover {
+    background: #faf8f3;
+}
+
+/* =================================
+   LIGHT MODE
+================================= */
+
+body.light-theme {
+    --background: #f5f7fb;
+    --surface: #ffffff;
+    --text: #263448;
+    --muted: #8490a2;
+    --border: #e7ebf1;
+    --input-bg: #ffffff;
+}
+
+body.light-theme .setting-card h2 {
+    color: #1b2c44;
+}
+
+/* =================================
+   DARK MODE
+================================= */
+
+body.dark-theme {
+    --background: #101827;
+    --surface: #1b2940;
+    --text: #edf2f8;
+    --muted: #b6c1d0;
+    --border: #35445c;
+    --input-bg: #253650;
+}
+
+body.dark-theme .main,
+body.dark-theme .settings-page,
+body.dark-theme .property-page {
+    color: var(--text);
+}
+
+body.dark-theme .topbar p,
+body.dark-theme .section-header p,
+body.dark-theme .setting-description,
+body.dark-theme .setting-row p,
+body.dark-theme .property-header p {
+    color: var(--muted);
+}
+
+body.dark-theme .stat-card,
+body.dark-theme .content-card,
+body.dark-theme .setting-card,
+body.dark-theme .property-form {
+    background: var(--surface);
+    color: var(--text);
+    border-color: var(--border);
+}
+
+body.dark-theme input,
+body.dark-theme select,
+body.dark-theme textarea {
+    background: var(--input-bg);
+    color: white;
+    border-color: var(--border);
+}
+
+body.dark-theme table th {
+    background: #253650;
+    color: #edf2f8;
+}
+
+body.dark-theme table td {
+    color: #dce5ef;
+    border-color: var(--border);
+}
+
+body.dark-theme tbody tr:hover {
+    background: #263650;
+}
+
+body.dark-theme .setting-card h2,
+body.dark-theme .property-form h2,
+body.dark-theme .settings-header h1,
+body.dark-theme .property-header h1 {
+    color: #f4f6fa;
+}
+
+body.dark-theme .back-btn {
+    background: #30425c;
+    color: white;
+}
+
+body.dark-theme .reset-btn {
+    background: #30425c;
+    color: white;
+}
+
+body.dark-theme .about-card p {
+    color: #c1ccda;
+}
+
+body.dark-theme .table-footer,
+body.dark-theme footer {
+    color: #aab6c6;
+}
+
+/* موبایل */
+
+@media (max-width: 650px) {
+    .add-btn,
+    .save-btn,
+    .save-setting {
+        min-height: 44px;
+    }
+
+    .stat-card,
+    .content-card,
+    .setting-card {
+        border-radius: 12px;
+    }
+}
+.add-btn,
+.save-btn,
+.save-setting {
+    background: var(--gold);
+    color: white;
+    border: none;
+}
+
+.add-btn:hover,
+.save-btn:hover,
+.save-setting:hover {
+    filter: brightness(.9);
+}
+
+/* دکمه مدیریت کاربران */
+.menu-btn {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 58px;
+  padding: 14px 18px;
+  margin: 8px 0;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: var(--shadow);
+  transition: all 0.2s ease;
+}
+
+.menu-btn:hover {
+  border-color: #3478c8;
+  transform: translateY(-2px);
+  background: var(--input-bg);
+}
+
+.menu-icon {
+  font-size: 22px;
+}
+
+.menu-arrow {
+  color: var(--muted);
+  font-size: 19px;
+  margin-right: auto;
+}
+
+.menu-btn:active {
+  transform: scale(0.98);
+}
+
+/* ظاهر یکسان تمام دکمه‌های منوی داشبورد */
+.menu-btn {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 13px;
+  width: 100%;
+  min-height: 65px;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: 1px solid transparent;
+  border-radius: 17px;
+  background: #f3f6fb;
+  color: #263b59;
+  text-decoration: none;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.menu-btn:hover {
+  background: #ffffff;
+  border-color: #dce5f2;
+  transform: translateX(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.10);
+}
+
+.menu-icon {
+  width: 28px;
+  text-align: center;
+  font-size: 20px;
+}
+
+.menu-btn:active {
+  transform: scale(0.98);
+}
+
+/* ظاهر یکسان تمام دکمه‌های منوی داشبورد */
+.menu-btn {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 13px;
+  width: 100%;
+  min-height: 65px;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: 1px solid transparent;
+  border-radius: 17px;
+  background: #f3f6fb;
+  color: #263b59;
+  text-decoration: none;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.25s ease;
+}
+
+.menu-btn:hover {
+  background: #ffffff;
+  border-color: #dce5f2;
+  transform: translateX(-3px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.10);
+}
+
+.menu-icon {
+  width: 28px;
+  text-align: center;
+  font-size: 20px;
+}
+
+.menu-btn:active {
+  transform: scale(0.98);
+}
+
+/* سفید کردن تمام دکمه‌های منوی کناری */
+.sidebar a,
+.sidebar nav a,
+.sidebar .nav-link,
+aside nav a {
+  background: #ffffff !important;
+  color: #263b59 !important;
+  border-radius: 16px !important;
+  min-height: 60px;
+  padding: 15px 18px !important;
+  margin: 8px 0 !important;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none !important;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+/* حالت حرکت موس */
+.sidebar a:hover,
+.sidebar nav a:hover,
+.sidebar .nav-link:hover,
+aside nav a:hover {
+  background: #eaf1fa !important;
+  color: #174f91 !important;
+}
+
+/* حذف تفاوت رنگ دکمه انتخاب‌شده */
+.sidebar a.active,
+.sidebar nav a.active,
+.sidebar .nav-link.active {
+  background: #ffffff !important;
+  color: #263b59 !important;
+}
+
+/* طراحی یکسان تمام دکمه‌های منو */
+.sidebar .menu-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+    min-height: 65px;
+    padding: 15px 20px;
+    margin: 9px 0;
+
+    background: #ffffff !important;
+    color: #263b59 !important;
+
+    border: 1px solid #e8edf4;
+    border-radius: 17px;
+
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+
+    transition: all 0.25s ease;
+}
+
+/* افکت حرکت موس برای همه */
+.sidebar .menu-btn:hover {
+    background: #eaf1fa !important;
+    border-color: #b9cce5;
+    color: #174f91 !important;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 7px 18px rgba(0,0,0,0.12);
+}
+
+/* افکت کلیک */
+.sidebar .menu-btn:active {
+    transform: scale(0.97);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* افکت انتخاب دکمه */
+.sidebar .menu-btn.active {
+    background: #ffffff !important;
+    border-color: #d7e3f2;
+    color: #174f91 !important;
+}
+
+/* آیکون‌ها */
+.sidebar .menu-btn .menu-icon {
+    font-size: 21px;
+    transition: transform 0.25s ease;
+}
+
+.sidebar .menu-btn:hover .menu-icon {
+    transform: scale(1.15);
+}
+
+/* طراحی یکسان تمام دکمه‌های منو */
+.sidebar .menu-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+    min-height: 65px;
+    padding: 15px 20px;
+    margin: 9px 0;
+
+    background: #ffffff !important;
+    color: #263b59 !important;
+
+    border: 1px solid #e8edf4;
+    border-radius: 17px;
+
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+
+    transition: all 0.25s ease;
+}
+
+/* افکت حرکت موس برای همه */
+.sidebar .menu-btn:hover {
+    background: #eaf1fa !important;
+    border-color: #b9cce5;
+    color: #174f91 !important;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 7px 18px rgba(0,0,0,0.12);
+}
+
+/* افکت کلیک */
+.sidebar .menu-btn:active {
+    transform: scale(0.97);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* افکت انتخاب دکمه */
+.sidebar .menu-btn.active {
+    background: #ffffff !important;
+    border-color: #d7e3f2;
+    color: #174f91 !important;
+}
+
+/* آیکون‌ها */
+.sidebar .menu-btn .menu-icon {
+    font-size: 21px;
+    transition: transform 0.25s ease;
+}
+
+.sidebar .menu-btn:hover .menu-icon {
+    transform: scale(1.15);
+}
+
+/* طراحی یکسان تمام دکمه‌های منو */
+.sidebar .menu-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+    min-height: 65px;
+    padding: 15px 20px;
+    margin: 9px 0;
+
+    background: #ffffff !important;
+    color: #263b59 !important;
+
+    border: 1px solid #e8edf4;
+    border-radius: 17px;
+
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+
+    transition: all 0.25s ease;
+}
+
+/* افکت حرکت موس برای همه */
+.sidebar .menu-btn:hover {
+    background: #eaf1fa !important;
+    border-color: #b9cce5;
+    color: #174f91 !important;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 7px 18px rgba(0,0,0,0.12);
+}
+
+/* افکت کلیک */
+.sidebar .menu-btn:active {
+    transform: scale(0.97);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* افکت انتخاب دکمه */
+.sidebar .menu-btn.active {
+    background: #ffffff !important;
+    border-color: #d7e3f2;
+    color: #174f91 !important;
+}
+
+/* آیکون‌ها */
+.sidebar .menu-btn .menu-icon {
+    font-size: 21px;
+    transition: transform 0.25s ease;
+}
+
+.sidebar .menu-btn:hover .menu-icon {
+    transform: scale(1.15);
+}
+
+/* طراحی یکسان تمام دکمه‌های منو */
+.sidebar .menu-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+    min-height: 65px;
+    padding: 15px 20px;
+    margin: 9px 0;
+
+    background: #ffffff !important;
+    color: #263b59 !important;
+
+    border: 1px solid #e8edf4;
+    border-radius: 17px;
+
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+
+    transition: all 0.25s ease;
+}
+
+/* افکت حرکت موس برای همه */
+.sidebar .menu-btn:hover {
+    background: #eaf1fa !important;
+    border-color: #b9cce5;
+    color: #174f91 !important;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 7px 18px rgba(0,0,0,0.12);
+}
+
+/* افکت کلیک */
+.sidebar .menu-btn:active {
+    transform: scale(0.97);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* افکت انتخاب دکمه */
+.sidebar .menu-btn.active {
+    background: #ffffff !important;
+    border-color: #d7e3f2;
+    color: #174f91 !important;
+}
+
+/* آیکون‌ها */
+.sidebar .menu-btn .menu-icon {
+    font-size: 21px;
+    transition: transform 0.25s ease;
+}
+
+.sidebar .menu-btn:hover .menu-icon {
+    transform: scale(1.15);
+}
+
+/* طراحی یکسان تمام دکمه‌های منو */
+.sidebar .menu-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: 100%;
+    min-height: 65px;
+    padding: 15px 20px;
+    margin: 9px 0;
+
+    background: #ffffff !important;
+    color: #263b59 !important;
+
+    border: 1px solid #e8edf4;
+    border-radius: 17px;
+
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+
+    transition: all 0.25s ease;
+}
+
+/* افکت حرکت موس برای همه */
+.sidebar .menu-btn:hover {
+    background: #eaf1fa !important;
+    border-color: #b9cce5;
+    color: #174f91 !important;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 7px 18px rgba(0,0,0,0.12);
+}
+
+/* افکت کلیک */
+.sidebar .menu-btn:active {
+    transform: scale(0.97);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+/* افکت انتخاب دکمه */
+.sidebar .menu-btn.active {
+    background: #ffffff !important;
+    border-color: #d7e3f2;
+    color: #174f91 !important;
+}
+
+/* آیکون‌ها */
+.sidebar .menu-btn .menu-icon {
+    font-size: 21px;
+    transition: transform 0.25s ease;
+}
+
+.sidebar .menu-btn:hover .menu-icon {
+    transform: scale(1.15);
+}
+
+/* =================================
+   افکت یکسان تمام دکمه‌های منو
+================================= */
+
+.sidebar a,
+.sidebar nav a,
+.sidebar-menu a,
+aside a {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+
+    width: 100% !important;
+    min-height: 62px !important;
+    padding: 15px 20px !important;
+    margin: 8px 0 !important;
+
+    background: #ffffff !important;
+    color: #263b59 !important;
+
+    border: 1px solid #e5eaf1 !important;
+    border-radius: 16px !important;
+
+    text-decoration: none !important;
+    font-weight: 600 !important;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05) !important;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        border-color 0.25s ease !important;
+}
+
+/* افکت حرکت موس */
+.sidebar a:hover,
+.sidebar nav a:hover,
+.sidebar-menu a:hover,
+aside a:hover {
+    background: #edf4ff !important;
+    color: #1768bd !important;
+    border-color: #b8cfee !important;
+
+    transform: translateY(-3px) !important;
+
+    box-shadow: 0 8px 18px rgba(23,104,189,0.14) !important;
+}
+
+/* افکت کلیک */
+.sidebar a:active,
+.sidebar nav a:active,
+.sidebar-menu a:active,
+aside a:active {
+    transform: scale(0.97) !important;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.08) !important;
+}
+
+/* دکمه انتخاب‌شده */
+.sidebar a.active,
+.sidebar nav a.active,
+.sidebar-menu a.active,
+aside a.active {
+    background: #ffffff !important;
+    color: #1768bd !important;
+    border-color: #d5e4f5 !important;
+}
+
+/* افکت آیکون‌ها */
+.sidebar a span,
+.sidebar-menu a span {
+    transition: transform 0.25s ease;
+}
+
+.sidebar a:hover span,
+.sidebar-menu a:hover span {
+    transform: scale(1.08);
+}

@@ -1,0 +1,351 @@
+
+/* مدیریت کاربران عالی پور */
+
+.users-welcome {
+    background: linear-gradient(120deg, #102d50, #286eaa);
+    color: white;
+    padding: 30px;
+    border-radius: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.users-welcome span {
+    font-size: 12px;
+    opacity: .8;
+}
+
+.users-welcome h2 {
+    margin: 12px 0;
+    font-size: 25px;
+}
+
+.users-welcome p {
+    margin: 0;
+    opacity: .85;
+}
+
+.users-welcome-icon {
+    font-size: 65px;
+}
+
+.users-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-bottom: 25px;
+}
+
+.user-stat {
+    background: white;
+    border: 1px solid #edf0f4;
+    padding: 22px;
+    border-radius: 15px;
+    box-shadow: 0 3px 15px rgba(0,0,0,.04);
+}
+
+.user-stat span {
+    color: #64748b;
+    font-size: 14px;
+}
+
+.user-stat h2 {
+    color: #183b62;
+    font-size: 29px;
+    margin: 12px 0 5px;
+}
+
+.user-stat small {
+    color: #94a3b8;
+}
+
+.users-panel {
+    background: white;
+    border-radius: 16px;
+    padding: 25px;
+    border: 1px solid #edf0f4;
+    box-shadow: 0 3px 15px rgba(0,0,0,.04);
+}
+
+.users-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.users-toolbar h2 {
+    color: #183b62;
+    margin: 0 0 8px;
+}
+
+.users-toolbar p {
+    color: #94a3b8;
+    font-size: 13px;
+    margin: 0;
+}
+
+.add-user-btn,
+.user-save {
+    background: #1768b1;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-family: inherit;
+    font-weight: 600;
+}
+
+.add-user-btn:hover,
+.user-save:hover {
+    background: #104c86;
+}
+
+.users-filters {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.users-filters input,
+.users-filters select,
+.user-form-group input,
+.user-form-group select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #e2e8f0;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 13px;
+    background: white;
+    outline: none;
+}
+
+.users-filters input:focus,
+.users-filters select:focus,
+.user-form-group input:focus,
+.user-form-group select:focus {
+    border-color: #3184d1;
+    box-shadow: 0 0 0 3px rgba(49,132,209,.1);
+}
+
+.users-table {
+    width: 100%;
+    min-width: 700px;
+    border-collapse: collapse;
+}
+
+.users-table th {
+    background: #f5f8fc;
+    color: #475569;
+    padding: 15px 12px;
+    text-align: right;
+    font-size: 13px;
+}
+
+.users-table td {
+    padding: 15px 12px;
+    border-bottom: 1px solid #edf0f4;
+    font-size: 13px;
+    color: #334155;
+}
+
+.users-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.user-role {
+    display: inline-block;
+    background: #dbeafe;
+    color: #1d4ed8;
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 11px;
+}
+
+.user-status {
+    display: inline-block;
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 11px;
+}
+
+.user-status.active {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.user-status.inactive {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.user-actions {
+    display: flex;
+    gap: 7px;
+}
+
+.user-edit,
+.user-delete {
+    border: none;
+    padding: 7px 10px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.user-edit {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.user-delete {
+    background: #fee2e2;
+    color: #dc2626;
+}
+
+.users-empty {
+    padding: 35px;
+    text-align: center;
+    color: #94a3b8;
+}
+
+.users-footer {
+    padding-top: 20px;
+    color: #64748b;
+    font-size: 13px;
+}
+
+.users-bottom {
+    text-align: center;
+    padding: 30px 10px;
+    color: #94a3b8;
+    font-size: 12px;
+    line-height: 2;
+}
+
+/* پنجره کاربران */
+
+.user-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15,23,42,.65);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 18px;
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.user-modal-overlay[hidden] {
+    display: none;
+}
+
+.user-modal {
+    width: 100%;
+    max-width: 650px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-sizing: border-box;
+    background: white;
+    padding: 25px;
+    border-radius: 17px;
+}
+
+.user-modal-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 25px;
+}
+
+.user-modal-header h2 {
+    margin: 0 0 8px;
+    color: #183b62;
+}
+
+.user-modal-header p {
+    margin: 0;
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.user-close {
+    border: none;
+    background: #f1f5f9;
+    width: 35px;
+    height: 35px;
+    border-radius: 8px;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.user-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 17px;
+}
+
+.user-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #334155;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.user-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.user-cancel {
+    border: none;
+    background: #f1f5f9;
+    padding: 12px 20px;
+    border-radius: 9px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+@media(max-width: 1000px) {
+    .users-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 650px) {
+    .users-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .users-filters {
+        grid-template-columns: 1fr;
+    }
+
+    .user-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .users-welcome {
+        padding: 20px;
+    }
+
+    .users-welcome h2 {
+        font-size: 19px;
+    }
+
+    .user-modal {
+        padding: 18px;
+    }
+}

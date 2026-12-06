@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>محاسبه کمیسیون | املاک عالی‌پور</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="commission.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<main class="commission-page">
+
+    <header class="commission-header">
+        <div>
+            <h1>محاسبه کمیسیون</h1>
+            <p>سیستم محاسبه درآمد و سهم مشاوران املاک عالی‌پور</p>
+        </div>
+
+        <a href="index.html" class="back-btn">بازگشت به داشبورد</a>
+    </header>
+
+    <!-- فرم محاسبه -->
+
+    <section class="commission-card">
+
+        <h2>ماشین‌حساب کمیسیون</h2>
+
+        <form id="commissionForm">
+
+            <div class="commission-grid">
+
+                <div class="form-group">
+                    <label>نوع معامله</label>
+                    <select id="dealType" required>
+                        <option value="">انتخاب کنید</option>
+                        <option value="فروش">خرید و فروش</option>
+                        <option value="رهن">رهن</option>
+                        <option value="اجاره">اجاره</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>نام ملک</label>
+                    <input id="propertyName" required
+                        placeholder="مثلاً آپارتمان ۱۲۰ متری">
+                </div>
+
+                <div class="form-group">
+                    <label>نام مشاور</label>
+                    <input id="consultantName" required
+                        placeholder="نام مشاور املاک">
+                </div>
+
+                <div class="form-group">
+                    <label>مبلغ پایه معامله (تومان)</label>
+                    <input type="number" id="dealPrice" min="0"
+                        required placeholder="مبلغ معامله">
+                </div>
+
+                <div class="form-group">
+                    <label>درصد کمیسیون طرفین (٪)</label>
+                    <input type="number" id="commissionRate"
+                        min="0" max="100" step="0.01"
+                        required value="0">
+                </div>
+
+                <div class="form-group">
+                    <label>تعداد طرف‌های پرداخت‌کننده</label>
+                    <select id="payerCount">
+                        <option value="1">یک طرف</option>
+                        <option value="2">دو طرف</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>سهم مشاور از کمیسیون (٪)</label>
+                    <input type="number" id="consultantRate"
+                        min="0" max="100" step="0.01"
+                        value="50" required>
+                </div>
+
+                <div class="form-group">
+                    <label>مالیات یا هزینه اضافی (تومان)</label>
+                    <input type="number" id="extraCost"
+                        min="0" value="0">
+                </div>
+
+            </div>
+
+            <div class="commission-actions">
+                <button type="submit" class="save-setting">
+                    محاسبه کمیسیون
+                </button>
+
+                <button type="reset" class="reset-btn" id="resetCommission">
+                    پاک کردن فرم
+                </button>
+            </div>
+
+        </form>
+
+    </section>
+
+    <!-- نتیجه محاسبه -->
+
+    <section class="commission-card result-card" id="resultCard" hidden>
+
+        <h2>نتیجه محاسبه</h2>
+
+        <div class="result-grid">
+
+            <div class="result-item">
+                <span>کمیسیون هر طرف</span>
+                <strong id="oneSideCommission">۰</strong>
+            </div>
+
+            <div class="result-item">
+                <span>مجموع کمیسیون</span>
+                <strong id="totalCommission">۰</strong>
+            </div>
+
+            <div class="result-item">
+                <span>سهم مشاور</span>
+                <strong id="consultantShare">۰</strong>
+            </div>
+
+            <div class="result-item">
+                <span>سهم دفتر</span>
+                <strong id="officeShare">۰</strong>
+            </div>
+
+            <div class="result-item">
+                <span>هزینه اضافی</span>
+                <strong id="extraResult">۰</strong>
+            </div>
+
+            <div class="result-item highlight-result">
+                <span>مجموع دریافتی با هزینه اضافی</span>
+                <strong id="grandTotal">۰</strong>
+            </div>
+
+        </div>
+
+        <div class="commission-actions">
+            <button type="button" class="save-setting" id="saveCalculation">
+                ذخیره محاسبه
+            </button>
+
+            <button type="button" class="copy-customer" id="copyCalculation">
+                کپی نتیجه
+            </button>
+        </div>
+
+    </section>
+
+    <!-- تاریخچه -->
+
+    <section class="commission-card">
+
+        <div class="history-header">
+            <div>
+                <h2>سوابق محاسبات</h2>
+                <p id="historyCount">تعداد محاسبات: ۰</p>
+            </div>
+
+            <input type="search" id="historySearch"
+                placeholder="جست‌وجوی سابقه...">
+        </div>
+
+        <div class="history-table-wrapper">
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>ملک</th>
+                        <th>مشاور</th>
+                        <th>نوع معامله</th>
+                        <th>کمیسیون</th>
+                        <th>سهم مشاور</th>
+                        <th>عملیات</th>
+                    </tr>
+                </thead>
+
+                <tbody id="historyList"></tbody>
+            </table>
+
+        </div>
+
+        <p id="emptyHistory">هنوز محاسبه‌ای ذخیره نشده است.</p>
+
+    </section>
+
+</main>
+
+<script src="theme.js"></script>
+<script src="commission.js"></script>
+
+</body>
+</html>

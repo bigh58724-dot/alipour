@@ -1,0 +1,149 @@
+
+.property-page {
+    max-width: 1100px;
+    margin: auto;
+    padding: 30px 20px;
+}
+
+.property-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.property-header h1 {
+    font-size: 25px;
+}
+
+.property-header p {
+    color: #8490a2;
+    margin-top: 8px;
+}
+
+.back-btn {
+    background: #172943;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.property-form {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #e8ebf1;
+}
+
+.property-form h2 {
+    font-size: 17px;
+    margin: 20px 0;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e8ebf1;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    margin-bottom: 17px;
+}
+
+.form-group label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #dfe4ec;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 13px;
+    outline: none;
+    background: #fff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #c99d50;
+}
+
+.full {
+    width: 100%;
+}
+
+.image-preview {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.image-preview img {
+    width: 110px;
+    height: 90px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.save-btn,
+.reset-btn {
+    border: none;
+    border-radius: 9px;
+    padding: 14px 28px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.save-btn {
+    background: #c99d50;
+    color: white;
+}
+
+.reset-btn {
+    background: #edf0f5;
+    color: #263650;
+}
+
+@media(max-width: 650px) {
+    .property-page {
+        padding: 15px 10px;
+    }
+
+    .property-form {
+        padding: 18px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .property-header {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+    }
+}
