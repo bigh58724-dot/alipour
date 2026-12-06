@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>مدیریت املاک عالی‌پور</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- منوی کناری -->
+    <aside class="sidebar">
+        <div class="brand">
+            <div class="brand-icon">A</div>
+            <div>
+                <h2>عالی‌پور</h2>
+                <span>REAL ESTATE</span>
+            </div>
+        </div>
+                     <nav class="menu">
+
+    <a href="index.html" class="menu-item">
+        ▦ داشبورد
+    </a>
+
+    <a href="properties.html" class="menu-item">
+        🏠 مدیریت املاک
+    </a>
+
+    <a href="property.html" class="menu-item">
+        ＋ ثبت ملک جدید
+    </a>
+
+    <a href="customers.html" class="menu-item">
+        👥 مشتریان
+    </a>
+
+    <a href="contracts.html" class="menu-item">
+        📋 قراردادها
+    </a>
+
+    <a href="commission.html" class="menu-item">
+        💰 محاسبه کمیسیون
+    </a>
+
+    <a href="reports.html" class="menu-item">
+        📊 گزارش‌ها
+    </a>
+
+    <a href="settings.html" class="menu-item">
+        ⚙ تنظیمات
+    </a>
+
+<a href="users.html" class="menu-btn">
+  <span class="menu-icon">👥</span>
+  <span>مدیریت کاربران</span>
+  <span class="menu-arrow">←</span>
+</a>
+
+</nav>
+
+        <div class="sidebar-footer">
+            <div class="user-avatar">A</div>
+            <div>
+
+                <strong>مدیر املاک</strong>
+                <small>حساب مدیریت</small>
+            </div>
+        </div>
+    </aside>
+
+    <!-- محتوای اصلی -->
+    <main class="main">
+
+        <header class="topbar">
+            <div>
+                <h1>داشبورد مدیریت</h1>
+                <p>به پنل مدیریت املاک عالی‌پور خوش آمدید.</p>
+            </div>
+            <div class="top-actions">
+                <span class="date" id="today"></span>
+            </div>
+        </header>
+
+        <section class="welcome">
+            <div>
+                <span>پنل مدیریت املاک</span>
+                <h2>به عالی‌پور خوش آمدید</h2>
+                <p>تمام فایل‌های ملکی خود را از اینجا مدیریت کنید.</p>
+            </div>
+            <div class="welcome-icon">⌂</div>
+        </section>
+
+        <!-- کارت‌های آماری -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-icon blue">⌂</div>
+                <span>کل فایل‌های ملکی</span>
+                <h2 id="totalCount">۳</h2>
+                <small>تمام املاک ثبت‌شده</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">↗</div>
+                <span>فایل‌های فروش</span>
+                <h2 id="saleCount">۱</h2>
+                <small>املاک آماده فروش</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">⌂</div>
+                <span>رهن و اجاره</span>
+                <h2 id="rentCount">۲</h2>
+                <small>فایل‌های اجاره</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon purple">♙</div>
+                <span>مشتریان</span>
+                <h2>۱۲</h2>
+                <small>مشتریان ثبت‌شده نمونه</small>
+            </div>
+
+        </section>
+
+        <!-- جدول املاک -->
+        <section class="content-card">
+
+            <div class="section-header">
+                <div>
+                    <h2>آخرین فایل‌های ملکی</h2>
+                    <p>فهرست فایل‌های ثبت‌شده در سیستم</p>
+                </div>
+
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="جست‌وجوی ملک..."
+                >
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>عنوان ملک</th>
+                            <th>منطقه</th>
+                            <th>متراژ</th>
+                            <th>نوع معامله</th>
+                            <th>قیمت</th>
+                            <th>وضعیت</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="propertyTable">
+                        <tr>
+                            <td>آپارتمان سه‌خوابه</td>
+                            <td>شهرک آغاجری</td>
+                            <td>۱۵۰ متر</td>
+                            <td>فروش</td>
+                            <td>۲۶ میلیارد</td>
+                            <td><span class="status sale">فعال</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>ویلایی تک‌واحدی</td>
+                            <td>شهرک منابع طبیعی</td>
+                            <td>۱۵۰ متر</td>
+                            <td>رهن</td>
+                            <td>۳۲۰۰ میلیون</td>
+                            <td><span class="status rent">فعال</span></td>
+                        </tr>
+
+                        <tr>
+                            <td>آپارتمان دوخوابه</td>
+                            <td>اهواز</td>
+                            <td>۱۰۰ متر</td>
+                            <td>اجاره</td>
+                            <td>توافقی</td>
+                            <td><span class="status rent">فعال</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="table-footer">
+                اطلاعات نمونه برای آموزش طراحی داشبورد
+            </div>
+
+        </section>
+
+        <footer>
+            AALIPOUR REAL ESTATE © 2026
+            <br>
+            سیستم مدیریت هوشمند املاک
+        </footer>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+<script src="theme.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
